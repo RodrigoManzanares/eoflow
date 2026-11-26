@@ -1,0 +1,26 @@
+{
+  "type": "FeatureCollection",
+  "name": "aranjuez_agricultural_aoi",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Aranjuez Tajo Valley Agricultural Test AOI",
+        "region": "Madrid, Spain",
+        "utm_zone": "30N"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-3.6550, 40.0150],
+            [-3.6400, 40.0150],
+            [-3.6400, 40.0250],
+            [-3.6550, 40.0250],
+            [-3.6550, 40.0150]
+          ]
+        ]
+      }
+    }
+  ]
+}

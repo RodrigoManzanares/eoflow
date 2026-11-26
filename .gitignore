@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environment & credentials (NEVER commit secrets)
+.env
+.env.local
+.env.*.local
+
+# Pipeline outputs & downloaded imagery cache
+output/
+data/
+cache/
+*.tif
+*.tiff
+*.jp2
+*.safe/
+*.SAFE/
+
+# Keep small committed test/demo fixtures tracked
+!examples/fixtures/**
+!tests/fixtures/**
+
+# Editors & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
