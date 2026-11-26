@@ -1,0 +1,15 @@
+New-Item -ItemType File -Path .nojekyll -Force | Out-Null
+
+@'
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="refresh" content="0; url=examples/reports/aranjuez-sentinel-ndvi-screening.html" />
+  <title>EOFlow — Aranjuez Sentinel-2 NDVI Screening Report</title>
+</head>
+<body>
+  <p>Redirecting to <a href="examples/reports/aranjuez-sentinel-ndvi-screening.html">Aranjuez Sentinel-2 NDVI Screening Report</a>...</p>
+</body>
+</html>
+'@ | Set-Content -Path index.html -Encoding UTF8
